@@ -14,6 +14,7 @@ function ItemCard({ item, onDelete }) {
       <p><strong>Discount:</strong> {item.discountPercentage}%</p>
       <p><strong>Author:</strong> {item.author}</p>
       <p><strong>Serial Number:</strong> {item.serialNumber}</p>
+      <p><strong>Stock:</strong> {item.stock}</p>
       <p>{item.description}</p>
 
       <div className="card-actions">
